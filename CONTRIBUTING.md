@@ -7,7 +7,7 @@
 ## How to Contribute
 1. **Bug Reports**: If you find a bug, please open an issue on GitHub with a clear description of the problem, and include any relevant logs, screenshots, or code samples.
 2. **Feature Requests**: If you have an idea for a new feature or improvement, please open an issue on GitHub with a detailed explanation of the feature, its benefits, and any proposed implementation details.
-3. **Code Contributions**: If you'd like to contribute code directly, follow these steps:
+3. **Code Contributions**: The following steps apply only to authorized repository collaborators. For bug reports or feature requests, use [GitHub Issues](https://github.com/wandb/parallel/issues).
    - Make sure you've set up the development environment as described above.
    - Create a new branch for your feature or bugfix. Use a descriptive branch name, such as `feature/new-feature` or `bugfix/issue-123`.
    - Make your changes, following the existing code style and conventions.
